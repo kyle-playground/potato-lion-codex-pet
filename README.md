@@ -14,7 +14,7 @@ A cheerful potato-bodied lion with a sunny golden face, orange scalloped mane, a
 For example:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/potato-lion-codex-pet.git
+git clone https://github.com/kyle-playground/potato-lion-codex-pet.git
 cp -R potato-lion-codex-pet ~/.codex/pets/potato-lion
 ```
 
